@@ -1,0 +1,221 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #F5F7FA;
+}
+
+/* Main styles */
+.Main {
+  display: flex;
+  flex-direction: row-reverse;
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.Main-content {
+  background-color: #FFFFFF;
+  box-shadow: 6px 6px 20px;
+  padding: 105px 90px;
+}
+
+/* About style */
+.About {
+  margin-bottom: 40px;
+}
+
+.about-position {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 17px;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.about-name {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 55px;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.about-personal {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+  color: #595959;
+  margin: 0 0 6px 0;
+}
+
+.personal-label {
+  font-weight: 700;
+  color: #000000;
+}
+
+.about-description {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  width: 400px;
+  color: #595959;
+}
+
+/* Project styles */
+.Projects {
+  margin-bottom: 50px;
+}
+
+.title {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 27px;
+  margin-bottom: 8px;
+  color: #000000;
+}
+
+/* Work styles */
+.work-position {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.organization {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  color: #FB6D3A;
+}
+
+.period {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 15px;
+  color: #A8A8A8;
+  margin-bottom: 10px;
+}
+
+.work-list {
+  padding: 0;
+  margin-left: 15px;
+}
+
+.work-list-item,
+.work-list li {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  color: #595959;
+}
+
+/* Education styles */
+.Education {
+  margin-bottom: 45px;
+}
+
+.education-position {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  color: #FB6D3A;
+  margin-bottom: 10px;
+}
+
+.specialty {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 17px;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+/* Sidebar styles */
+.Sidebar {
+  background-color: #1E2939;
+  padding-top: 40px;
+  width: 370px;
+}
+
+.photo {
+  width: 370px;
+  margin-bottom: 50px;
+}
+
+.Contacts,
+.tech-skills,
+.Soft-skills {
+  margin-left: 40px;
+}
+
+/* Sidebar headings */
+.sidebar-title {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 27px;
+  margin-bottom: 15px;
+}
+
+/* Contacts block */
+.Contacts {
+  margin-bottom: 50px;
+}
+
+.Contacts p {
+  margin: 0 0 10px 0;
+}
+
+/* Left label column */
+.Contact-typy {
+  color: #FF8A50;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 24px;
+  display: inline-block;
+  width: 120px;
+}
+
+/* Right values */
+.contact-value {
+  color: #E6EDF5;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.contact-link {
+  color: #E6EDF5;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+/* Sidebar lists (Persönliche Stärken / Hobbys) */
+.Sidebar ul {
+  padding: 0;
+  margin-left: 18px;
+}
+
+.Sidebar li {
+  color: #E6EDF5;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.Sidebar li::marker {
+  color: #FF8A50;
+}
